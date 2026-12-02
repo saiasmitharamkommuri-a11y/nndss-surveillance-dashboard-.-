@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.env
+storage/processed_csv/*.csv
+storage/reports/*.md
+storage/reports/*.json

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+storage/processed_csv/*.csv
+storage/reports/*.md
+storage/reports/*.json
+.git/
